@@ -1,2 +1,2 @@
-# Electroll
-Electroll OCR
+# Electoral
+Electoral OCR
